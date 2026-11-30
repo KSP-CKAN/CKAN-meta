@@ -1,0 +1,67 @@
+{
+    "spec_version": "v1.10",
+    "identifier": "Prismaris",
+    "name": "Prismaris",
+    "abstract": "Prismaris adds 30 colorful new planets and moons into KSP. The system is centered on a singular F5.5V star with a gateway placed in orbit of a new dwarf planet orbiting Kerbol and the other side orbits the 5th planet in the system, giving players the choice to move in any direction they want",
+    "author": "LakeDraws",
+    "version": "1.0.1",
+    "ksp_version": "1.12.5",
+    "license": "MIT",
+    "resources": {
+        "spacedock": "https://spacedock.info/mod/4637/Prismaris",
+        "x_screenshot": "https://spacedock.info/content/LakeDraws_192311/Prismaris/Prismaris-1791143275.png"
+    },
+    "tags": [
+        "config",
+        "planet-pack"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Kopernicus"
+        },
+        {
+            "name": "KopernicusExpansion"
+        },
+        {
+            "name": "Singularity"
+        },
+        {
+            "name": "VertexColorMapEmissive"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "EnvironmentalVisualEnhancements"
+        },
+        {
+            "name": "Scatterer"
+        },
+        {
+            "name": "ParallaxContinued"
+        },
+        {
+            "name": "Deferred"
+        }
+    ],
+    "install": [
+        {
+            "find": "Prismaris",
+            "install_to": "GameData",
+            "filter_regexp": "Patches/LoadingScreens/Sigma88LoadingScreens\\.dll$"
+        }
+    ],
+    "download": "https://spacedock.info/mod/4637/Prismaris/download/1.0.1",
+    "download_size": 1110159057,
+    "download_hash": {
+        "sha1": "5728644865023C1662F9EC9612775D37F9C9EBAE",
+        "sha256": "D53865879B0DBB32724D6FE4030A27CAB5822C5D9FF456BDA8138F1F29CFCED4"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 5123280358,
+    "release_date": "2026-11-09T02:49:12.708949Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
