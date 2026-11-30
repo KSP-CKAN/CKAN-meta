@@ -1,0 +1,36 @@
+{
+    "spec_version": 1,
+    "identifier": "KKBlocks",
+    "name": "KKBlocks",
+    "abstract": "Six shapes, seven sizes and twelve colours of save-compatible static building blocks for Kerbal Konstructs.",
+    "description": "KKBlocks adds 42 ready-to-place static objects for Kerbal Konstructs, so\nyou can build bases, launch-site scenery, ramps and decorative structures\nwithout importing models. It covers six shapes (cube, 45-degree ramp,\npyramid, cylinder, dome and sphere) in seven sizes (0.5, 1, 2, 4, 8, 16\nand 32 m). Each static ships twelve colours through the stock TextureSet\nsystem, giving 504 combinations that can be switched at any time in the\nKerbal Konstructs instance editor.\n\nThe original cube statics keep their exact names and mesh files, so\nexisting saves and placed instances keep working. Every mesh uses one\nstock-like KSP/Diffuse material and a single submesh; the origin sits at\nthe bottom centre, so objects scale upward from the ground. Ramps,\npyramids, cylinders and domes have solid convex mesh colliders, cubes have\na box collider and spheres have a sphere collider, making ramps drivable\nand spheres able to roll. There is no plugin, no ModuleManager patch and\nno runtime model generation: the .mu files are produced offline by the\nincluded MuTool source.\n\nRequirements: Kerbal Space Program 1.12.0 through 1.12.5 (tested on\n1.12.5) and Kerbal Konstructs 1.12.3 or newer. Those are the only hard\ndependencies - no texture packs, no plugins and no other mods are needed.\nVisual mods such as Scatterer, EVE, TUFX or Deferred are optional.\nKKBlocks is save-compatible and can be installed or removed at any time;\nplaced instances remain in the Kerbal Konstructs save data.\n\nNeed help or want to share a build? Join the Discord:\nhttps://discord.gg/GEjdeqJE6g\n\nLicensed under MIT: you may use, modify and redistribute it, including in\nmod packs, as long as the copyright and license notice are kept.",
+    "author": "Lynx",
+    "version": "1.0.0",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.5",
+    "license": "MIT",
+    "resources": {
+        "repository": "https://github.com/ehemaliger56-debug/KKBlocks",
+        "bugtracker": "https://github.com/ehemaliger56-debug/KKBlocks/issues"
+    },
+    "tags": [
+        "buildings",
+        "config"
+    ],
+    "depends": [
+        {
+            "name": "KerbalKonstructs",
+            "min_version": "v1.12.3.0"
+        }
+    ],
+    "download": "https://github.com/ehemaliger56-debug/KKBlocks/releases/download/1.0.0/KKBlocks-1.0.0.zip",
+    "download_size": 53008,
+    "download_hash": {
+        "sha1": "CF0C0CC25437CB11FD29995329A158E3B7030EED",
+        "sha256": "99D8EA283DDBF48098268D053D16CAD41719C7AE1F232DA1A2094A24553A5DD0"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 285830,
+    "release_date": "2026-11-22T16:32:17Z",
+    "x_generated_by": "netkan"
+}
