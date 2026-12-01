@@ -1,15 +1,14 @@
 {
-    "spec_version": "v1.4",
+    "spec_version": "v1.2",
     "identifier": "SubTrim",
     "name": "SubTrim",
-    "abstract": "Automatic neutral trim and depth hold for submarines. Drives the boat's own ballast (KerbalPowers Naval, BuoyancyAdjuster, WildBlueTools, ballast water) so BDArmory's Submarine AI can hold depth.",
+    "abstract": "Automatic neutral trim and depth hold for KSP submarines (works with BDArmory AI, KerbalPowers Naval, BuoyancyAdjuster, WildBlueTools)",
     "author": "Skizzy-create",
     "version": "1.0.1",
     "ksp_version_min": "1.12.0",
     "ksp_version_max": "1.12.99",
     "license": "MIT",
     "resources": {
-        "homepage": "https://github.com/Skizzy-create/SubTrim",
         "repository": "https://github.com/Skizzy-create/SubTrim",
         "bugtracker": "https://github.com/Skizzy-create/SubTrim/issues",
         "remote-avc": "https://raw.githubusercontent.com/Skizzy-create/SubTrim/main/GameData/SubTrim/SubTrim.version"
@@ -42,12 +41,6 @@
         },
         {
             "name": "HullBreach"
-        }
-    ],
-    "install": [
-        {
-            "find": "SubTrim",
-            "install_to": "GameData"
         }
     ],
     "download": "https://github.com/Skizzy-create/SubTrim/releases/download/v1.0.1/SubTrim-1.0.1.zip",
