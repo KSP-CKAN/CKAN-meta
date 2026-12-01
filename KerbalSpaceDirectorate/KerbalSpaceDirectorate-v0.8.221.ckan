@@ -1,0 +1,58 @@
+{
+    "spec_version": "v1.36",
+    "identifier": "KerbalSpaceDirectorate",
+    "name": "Kerbal Space Directorate",
+    "abstract": "Run a space agency: hire kerbals, set the budget, and let AI engineers design and your crews fly the missions.",
+    "author": "Blackbox Entertainment",
+    "version": "v0.8.221",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.99",
+    "license": "MIT",
+    "release_status": "testing",
+    "resources": {
+        "homepage": "https://github.com/blackbox-entertainment/Kerbal-Space-Directorate",
+        "repository": "https://github.com/blackbox-entertainment/Kerbal-Space-Directorate",
+        "bugtracker": "https://github.com/blackbox-entertainment/Kerbal-Space-Directorate/issues",
+        "remote-avc": "https://raw.githubusercontent.com/blackbox-entertainment/Kerbal-Space-Directorate/main/GameData/KSA/KSA.version"
+    },
+    "tags": [
+        "plugin",
+        "career",
+        "crewed",
+        "config"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "Kerbalism"
+        },
+        {
+            "name": "HooliganLabsAirships"
+        },
+        {
+            "name": "KerbalPlanetaryBaseSystems"
+        },
+        {
+            "name": "StationPartsExpansionRedux"
+        }
+    ],
+    "install": [
+        {
+            "find": "KSA",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/blackbox-entertainment/Kerbal-Space-Directorate/releases/download/v0.8.221/KerbalSpaceDirectorate-0.8.221.zip",
+    "download_size": 650352,
+    "download_hash": {
+        "sha256": "5AD2CDADB360E0820DA9F597CC25A71725E1179F8EB68350A3F44C0359AE76F3"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 1610972,
+    "release_date": "2026-11-05T20:02:28Z",
+    "x_generated_by": "netkan"
+}
