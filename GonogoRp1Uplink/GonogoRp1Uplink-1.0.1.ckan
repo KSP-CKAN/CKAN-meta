@@ -1,0 +1,67 @@
+{
+    "spec_version": 1,
+    "identifier": "GonogoRp1Uplink",
+    "name": "Gonogo RP-1 Uplink",
+    "abstract": "Gonogo integration for RP-1.",
+    "author": "jpeps",
+    "version": "1.0.1",
+    "ksp_version": "1.12",
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://ksp-gonogo.github.io/",
+        "repository": "https://github.com/ksp-gonogo/gonogo-uplinks",
+        "bugtracker": "https://github.com/ksp-gonogo/gonogo-uplinks/issues",
+        "manual": "https://github.com/ksp-gonogo/gonogo-uplinks/blob/main/uplinks/rp1/README.md"
+    },
+    "tags": [
+        "plugin",
+        "information",
+        "control"
+    ],
+    "depends": [
+        {
+            "name": "RP-1",
+            "min_version": "v4.7.0.0"
+        },
+        {
+            "name": "GonogoContractConfiguratorUplink"
+        },
+        {
+            "name": "GonogoFerramAerospaceResearchUplink"
+        },
+        {
+            "name": "GonogoKerbalismUplink"
+        },
+        {
+            "name": "GonogoRealFuelsUplink"
+        },
+        {
+            "name": "Gonogo",
+            "min_version": "1.0.0"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "GonogoKosUplink"
+        },
+        {
+            "name": "GonogoMechJebUplink"
+        },
+        {
+            "name": "GonogoRealAntennasUplink"
+        },
+        {
+            "name": "GonogoTestFlightUplink"
+        }
+    ],
+    "download": "https://github.com/ksp-gonogo/gonogo-uplinks/releases/download/rp1-v1.0.1/GonogoRp1Uplink.zip",
+    "download_size": 181838,
+    "download_hash": {
+        "sha1": "53377BAA8D771F924D5D2B0B68D709669732608F",
+        "sha256": "CDF527C00D017B92A55352AB63C8D45E4E4D79C8D2F252C344DA0145ABB7ECEC"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 486517,
+    "release_date": "2026-11-16T01:59:01Z",
+    "x_generated_by": "netkan"
+}
