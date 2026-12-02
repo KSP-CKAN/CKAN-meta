@@ -1,0 +1,57 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "KerbalScienceOverhaul-CrowdSourcedScience",
+    "name": "Kerbal Science Overhaul - Localized CrowdSourced Science",
+    "abstract": "Localized and revised version of CrowdSourced Science, with extra results for JNSQ biomes. Replaces the original CrowdSourced Science.",
+    "author": "Rjoande",
+    "version": "1.3.2",
+    "ksp_version_min": "1.12",
+    "ksp_version_max": "1.12",
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/",
+        "repository": "https://github.com/Rjoande/KerbalScienceOverhaul",
+        "bugtracker": "https://github.com/Rjoande/KerbalScienceOverhaul/issues",
+        "metanetkan": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/ckan/KerbalScienceOverhaul-CrowdSourcedScience.netkan"
+    },
+    "tags": [
+        "config",
+        "science"
+    ],
+    "localizations": [
+        "en-us",
+        "it-it",
+        "zh-cn"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "KerbalScienceOverhaul"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "CrowdSourcedScience"
+        }
+    ],
+    "install": [
+        {
+            "find": "KSO_CrowdSourcedScience",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/Rjoande/KerbalScienceOverhaul/releases/download/v1.3.2/KerbalScienceOverhaul_v1.3.2.zip",
+    "download_size": 4668126,
+    "download_hash": {
+        "sha1": "FCF7676D62DF302D19C1AE51F3BC531FEC2EA6E3",
+        "sha256": "3C26AC577855AA5D973CA41A697B096202E42B252EB69481396214E436D6F7B5"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 3123482,
+    "release_date": "2026-12-02T21:35:48Z",
+    "x_generated_by": "netkan"
+}
