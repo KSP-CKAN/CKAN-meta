@@ -1,0 +1,49 @@
+{
+    "spec_version": "v1.10",
+    "identifier": "RimalPlanetPack",
+    "name": "Rimal Planet Pack",
+    "abstract": "Adds Dune Inspired Hand-Made Star Systems, Also my first mod pack.",
+    "author": "SaadAlsharekh",
+    "version": "0.4.0",
+    "ksp_version": "1.12.5",
+    "license": "CC-BY-SA",
+    "resources": {
+        "spacedock": "https://spacedock.info/mod/4395/Rimal%20Planet%20Pack",
+        "x_screenshot": "https://spacedock.info/content/SaadAlsharekh_188073/Rimal_Planet_Pack/Rimal_Planet_Pack-1785597513.png"
+    },
+    "tags": [
+        "config",
+        "planet-pack"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Kopernicus"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "Scatterer"
+        }
+    ],
+    "install": [
+        {
+            "find": "RimalSystem",
+            "install_to": "GameData",
+            "filter_regexp": "~$"
+        }
+    ],
+    "download": "https://spacedock.info/mod/4395/Rimal%20Planet%20Pack/download/0.4.0",
+    "download_size": 459078620,
+    "download_hash": {
+        "sha1": "452C4E92E0AF524BFBCE95A0A21BC39C0718E287",
+        "sha256": "3214586DB4F188A8415BE7C67285EE4245C1176F90F17D67402D1F1C97CCFAB8"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 874693898,
+    "release_date": "2026-12-02T05:54:27.83794Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
