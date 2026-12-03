@@ -1,0 +1,59 @@
+{
+    "spec_version": "v1.34",
+    "identifier": "kOS-MechJeb2",
+    "name": "kOS.MechJeb2.Addon",
+    "abstract": "This addon provides a direct integration layer between kOS and MechJeb2",
+    "author": "belpyro",
+    "version": "0.0.5",
+    "ksp_version": "1.12.5",
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/229195-112x-kosmechjebaddon-integration-layer-between-kos-and-mechjeb2",
+        "spacedock": "https://spacedock.info/mod/4031/kOS.MechJeb2.Addon",
+        "repository": "https://github.com/belpyro/kOS.MechJeb2.Addon",
+        "bugtracker": "https://github.com/belpyro/kOS.MechJeb2.Addon/issues",
+        "remote-avc": "https://github.com/belpyro/kOS.MechJeb2.Addon/releases/latest/download/kOS.MechJeb2.Addon.version"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "kOS"
+        },
+        {
+            "name": "MechJeb2"
+        }
+    ],
+    "supports": [
+        {
+            "name": "kOS"
+        },
+        {
+            "name": "MechJeb2"
+        }
+    ],
+    "install": [
+        {
+            "find": "kOS.MechJeb2.Addon",
+            "install_to": "GameData",
+            "filter": [
+                "__MACOSX",
+                ".DS_Store"
+            ]
+        }
+    ],
+    "download": [
+        "https://github.com/belpyro/kOS.MechJeb2.Addon/releases/download/v0.0.5/kOS.MechJeb2.Addon-v0.0.5.zip",
+        "https://spacedock.info/mod/4031/kOS.MechJeb2.Addon/download/0.0.5"
+    ],
+    "download_size": 107827,
+    "download_hash": {
+        "sha1": "472010877E6CCB363CDB673780440FFB51670B97",
+        "sha256": "18C485ED9B95A0F89182482E4849DE3190A2F1310177919628A464F930E0FAB3"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 289253,
+    "release_date": "2026-12-03T14:32:04.866791Z",
+    "x_generated_by": "netkan"
+}
