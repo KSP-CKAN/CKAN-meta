@@ -1,0 +1,63 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "MissionController2",
+    "name": "Mission Controller 3",
+    "abstract": "Custom in-game contracts, agency bidding, SpaceX/parachute stage recovery, and career economy for KSP",
+    "author": "Malkuth74",
+    "version": "2:3.4.0.8RC3",
+    "ksp_version_min": "1.10.0",
+    "ksp_version_max": "1.12.99",
+    "license": "GPL-3.0",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/40183-*",
+        "repository": "https://github.com/malkuth1974/MissionController2",
+        "bugtracker": "https://github.com/malkuth1974/MissionController2/issues",
+        "manual": "https://github.com/malkuth1974/MissionController2/wiki",
+        "remote-avc": "https://raw.githubusercontent.com/malkuth1974/MissionController2/master/MissionController3.version"
+    },
+    "tags": [
+        "plugin",
+        "career"
+    ],
+    "localizations": [
+        "en-us"
+    ],
+    "depends": [
+        {
+            "name": "Harmony2"
+        },
+        {
+            "name": "ClickThroughBlocker"
+        },
+        {
+            "name": "ToolbarController"
+        },
+        {
+            "name": "SpaceTuxLibrary"
+        },
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "KerbalAlarmClock"
+        }
+    ],
+    "install": [
+        {
+            "find": "Missioncontroller",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/malkuth1974/MissionController2/releases/download/v3.4.0.8RC3/Missioncontroller-3.4.0.8RC3.zip",
+    "download_size": 20436204,
+    "download_hash": {
+        "sha1": "2592FB8797DE7B2322CD07FCC9CA43B418764974",
+        "sha256": "7006EE7C91D03516928D789EC06828D0A84F2F9964D86AE9C3431F64915F8172"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 44358753,
+    "release_date": "2026-12-06T16:02:59Z",
+    "x_generated_by": "netkan"
+}
