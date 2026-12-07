@@ -1,0 +1,63 @@
+{
+    "spec_version": "v1.8",
+    "identifier": "DaringDoLaunchSystem",
+    "name": "Daring Do Launch System",
+    "abstract": "Bring Captain Earth’s Pegasus to KSP as Daring Do, with Shuttle Mice, SRBs, a four-panel fairing, and BDB/ACK engine integration.",
+    "author": "JoeWest1",
+    "version": "2.6.0",
+    "ksp_version_min": "1.12.3",
+    "ksp_version_max": "1.12.5",
+    "license": [
+        "CC-BY-NC-4.0",
+        "CC-BY-NC-SA-4.0"
+    ],
+    "resources": {
+        "spacedock": "https://spacedock.info/mod/4738/Daring%20Do%20Launch%20System",
+        "x_screenshot": "https://spacedock.info/content/JoeWest1_169987/Daring_Do_Launch_System/Daring_Do_Launch_System-1793041062.png"
+    },
+    "tags": [
+        "parts",
+        "config"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "name": "CommunityResourcePack"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "SimpleAdjustableFairings"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "TexturesUnlimited"
+        },
+        {
+            "name": "BluedogDB"
+        }
+    ],
+    "install": [
+        {
+            "find": "PegasusTankCore",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://spacedock.info/mod/4738/Daring%20Do%20Launch%20System/download/2.6.0",
+    "download_size": 22369300,
+    "download_hash": {
+        "sha1": "CC924DB5E94A9C339C23A39C470C68346EB363BE",
+        "sha256": "D6C2E462E84E548610AC0013FC19474E111F883D206B54A18DD6D4E2CD6F3EFB"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 5121278,
+    "release_date": "2026-12-07T11:41:06.239178Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
