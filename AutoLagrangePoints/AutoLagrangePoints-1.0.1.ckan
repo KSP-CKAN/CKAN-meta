@@ -1,0 +1,50 @@
+{
+    "spec_version": "v1.34",
+    "identifier": "AutoLagrangePoints",
+    "name": "Auto Lagrange Points",
+    "abstract": "A Kerbal Space Program mod that adds approximate L1 and L2 points around celestial bodies, represented as map-visible objects using KSP’s standard physics.",
+    "author": "kapi3217",
+    "version": "1.0.1",
+    "ksp_version": "1.12.5",
+    "license": "GPL-3.0",
+    "resources": {
+        "spacedock": "https://spacedock.info/mod/4922/AutoLagrangePoints",
+        "repository": "https://github.com/kapi3217/AutoLagrangePoints",
+        "bugtracker": "https://github.com/kapi3217/AutoLagrangePoints/issues",
+        "x_screenshot": "https://spacedock.info/content/kapi3217_196293/AutoLagrangePoints/AutoLagrangePoints-1796419687.png"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "Kopernicus"
+        }
+    ],
+    "install": [
+        {
+            "find": "AutoLagrangePoints",
+            "install_to": "GameData",
+            "filter": [
+                "__MACOSX",
+                ".DS_Store",
+                ".git",
+                ".gitignore"
+            ]
+        }
+    ],
+    "download": [
+        "https://spacedock.info/mod/4922/AutoLagrangePoints/download/1.0.1",
+        "https://github.com/kapi3217/AutoLagrangePoints/releases/download/1.0.1/AutoLagrangePoints-1.0.1.zip"
+    ],
+    "download_size": 24114,
+    "download_hash": {
+        "sha1": "ED4588BA1C8E5602F4DB717691304507A1AB65CB",
+        "sha256": "B98EC46FEB0C40BCC069486CB7CEA2756FB9FF396C37C2A11BC066E97A6805A0"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 49713,
+    "release_date": "2026-12-05T07:03:44Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
