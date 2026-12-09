@@ -1,0 +1,62 @@
+{
+    "spec_version": "v1.26",
+    "identifier": "TiltEmContinuedCompatibilityPatchforOuterPlanetseXpansion",
+    "name": "TiltEm Continued Compatibility Patch for Outer Planets eXpansion",
+    "abstract": "I wanted to play OPX with TiltEm in KSP but there were no TIltEm Configs for it so I made this mod.",
+    "author": "HygieaWokeUp",
+    "version": "1.0.2",
+    "ksp_version": "1.12.5",
+    "license": "MIT",
+    "resources": {
+        "spacedock": "https://spacedock.info/mod/4946/TiltEm%20Continued%20Compatibility%20Patch%20for%20Outer%20Planets%20eXpansion",
+        "x_screenshot": "https://spacedock.info/content/HygieaWokeUp_197241/TiltEm_Continued_Compatibility_Patch_for_Outer_Planets_EXpansion/TiltEm_Continued_Compatibility_Patch_for_Outer_Planets_EXpansion-1796778436.png"
+    },
+    "tags": [
+        "config",
+        "planet-pack"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Kopernicus"
+        },
+        {
+            "name": "TiltEm-Continued"
+        },
+        {
+            "any_of": [
+                {
+                    "name": "OPX-JoolPlus"
+                },
+                {
+                    "name": "OPX-SarnusPlus"
+                },
+                {
+                    "name": "OPX-UrlumPlus"
+                },
+                {
+                    "name": "NeidonPlus"
+                }
+            ]
+        }
+    ],
+    "install": [
+        {
+            "find": "OPXTiltEm",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://spacedock.info/mod/4946/TiltEm%20Continued%20Compatibility%20Patch%20for%20Outer%20Planets%20eXpansion/download/1.0.2",
+    "download_size": 10642,
+    "download_hash": {
+        "sha1": "91C1B16A1F5CBD59E2E2552E1D053A77B3393827",
+        "sha256": "04178FB20D932E09B4723E04A9194DD8E5CAD4F715FA89ED421C1C6D70A31D1A"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 21960,
+    "release_date": "2026-12-09T18:32:39.845015Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
