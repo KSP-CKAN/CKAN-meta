@@ -1,0 +1,70 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "TheFiveEchoesCore",
+    "name": "The Five Echoes - Core",
+    "abstract": "Core textures and configs for The Five Echoes planet pack",
+    "author": [
+        "Space Fox Oprissmian",
+        "CharonSSS"
+    ],
+    "version": "Beta-0.5.1",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.13.99",
+    "license": "CC-BY-NC-SA-4.0",
+    "resources": {
+        "repository": "https://github.com/TheFiveEchoes/TheFiveEchoes",
+        "bugtracker": "https://github.com/TheFiveEchoes/TheFiveEchoes/issues"
+    },
+    "tags": [
+        "config",
+        "plugin"
+    ],
+    "localizations": [
+        "en-us"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Kopernicus",
+            "min_version": "2:release-1.12.1-253"
+        },
+        {
+            "name": "AdvancedPQSTools"
+        },
+        {
+            "name": "TheFiveEchoesRhakuutra"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "TheFiveEchoesRSA"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "TiltEm-Continued"
+        }
+    ],
+    "install": [
+        {
+            "find": "_Core",
+            "install_to": "GameData/TheFiveEchoes"
+        },
+        {
+            "file": "GameData/TheFiveEchoes/TheFiveEchoesSettings.cfg",
+            "install_to": "GameData/TheFiveEchoes"
+        }
+    ],
+    "download": "https://github.com/TheFiveEchoes/TheFiveEchoes/releases/download/Beta-0.5.1/TheFiveEchoes-Core.zip",
+    "download_size": 233004426,
+    "download_hash": {
+        "sha1": "34AA5F71AB35164BCB33CC868DD557E29ED920CF",
+        "sha256": "681D62C801ABBC4D18E6A4D829CD3FCA8023FAEAB974540D39607BAF3380CB23"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 319320541,
+    "release_date": "2026-12-15T04:46:58Z",
+    "x_generated_by": "netkan"
+}
