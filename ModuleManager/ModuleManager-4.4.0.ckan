@@ -1,0 +1,42 @@
+{
+    "spec_version": "v1.16",
+    "identifier": "ModuleManager",
+    "name": "Module Manager",
+    "abstract": "Modify KSP configs without conflict",
+    "author": [
+        "ialdabaoth",
+        "Sarbian",
+        "Blowfish"
+    ],
+    "version": "4.4.0",
+    "ksp_version_min": "1.8",
+    "ksp_version_max": "1.12",
+    "license": "CC-BY-SA",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/50533-*",
+        "repository": "https://github.com/sarbian/ModuleManager",
+        "bugtracker": "https://github.com/sarbian/ModuleManager/issues",
+        "manual": "https://github.com/sarbian/ModuleManager/wiki/Module-Manager-Syntax"
+    },
+    "tags": [
+        "plugin",
+        "library"
+    ],
+    "install": [
+        {
+            "find_regexp": "ModuleManager.*\\.dll$",
+            "find_matches_files": true,
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/sarbian/ModuleManager/releases/download/v4.4.0/ModuleManager-4.4.0.zip",
+    "download_size": 74387,
+    "download_hash": {
+        "sha1": "29AFAB0067A6B87B45385B2689F0B97D5770D1B4",
+        "sha256": "0BB9442CB2ED7D8FC55F2895503051971DDB3931F7D7367C1C837A0984762AB2"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 163840,
+    "release_date": "2026-12-18T22:48:16Z",
+    "x_generated_by": "netkan"
+}
