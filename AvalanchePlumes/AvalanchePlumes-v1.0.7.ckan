@@ -1,0 +1,72 @@
+{
+    "spec_version": "v1.34",
+    "identifier": "AvalanchePlumes",
+    "name": "Avalanche Plumes",
+    "abstract": "Improving SRB Plume Visuals",
+    "author": [
+        "KochieBR",
+        "Adiri-KSP"
+    ],
+    "version": "v1.0.7",
+    "ksp_version": "1.12.5",
+    "license": "CC-BY-NC-SA",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/231984-112x-avalanche-plumes-a-mod-to-drastically-improve-the-visuals-of-solid-rocket-motors/",
+        "spacedock": "https://spacedock.info/mod/3650/Avalanche%20Plumes",
+        "repository": "https://github.com/Adiri-KSP/Avalanche-Plumes",
+        "bugtracker": "https://github.com/Adiri-KSP/Avalanche-Plumes/issues",
+        "x_screenshot": "https://spacedock.info/content/Kochi_71800/Avalanche_Plumes/Avalanche_Plumes-1773532890.png"
+    },
+    "tags": [
+        "config",
+        "graphics"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Waterfall"
+        },
+        {
+            "name": "SmokeScreen"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "StockWaterfallEffects"
+        },
+        {
+            "name": "RestockWaterfallExpansion"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "SRBWaterfallEffects"
+        },
+        {
+            "name": "RealPlume"
+        }
+    ],
+    "install": [
+        {
+            "find": "Avalanche",
+            "install_to": "GameData",
+            "filter": ".git"
+        }
+    ],
+    "download": [
+        "https://spacedock.info/mod/3650/Avalanche%20Plumes/download/v1.0.7",
+        "https://github.com/Adiri-KSP/Avalanche-Plumes/releases/download/v1.0.7/Avalanche_1.0.7.zip"
+    ],
+    "download_size": 1377620,
+    "download_hash": {
+        "sha1": "54800663C1DDF5938DB17B2968D2F9924E668E23",
+        "sha256": "8C339110F32D255F21C21F886EFCF724B1900F2E05EDD0216E81E051362DE8FB"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 1774888,
+    "release_date": "2026-12-17T06:41:00Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
