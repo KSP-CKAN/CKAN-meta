@@ -1,0 +1,54 @@
+{
+    "spec_version": "v1.36",
+    "identifier": "PartSculptor",
+    "name": "Part Sculptor",
+    "abstract": "PartSculptor is a part-scaling and face-morphing mod for KSP 1",
+    "author": "linuxgurugamer",
+    "version": "0.0.7.63",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.99",
+    "license": "CC-BY-NC-SA",
+    "release_status": "testing",
+    "resources": {
+        "repository": "https://github.com/linuxgurugamer/PartSculptor",
+        "bugtracker": "https://github.com/linuxgurugamer/PartSculptor/issues",
+        "remote-avc": "https://raw.githubusercontent.com/linuxgurugamer/PartSculptor/refs/heads/master/PartSculptor.version"
+    },
+    "tags": [
+        "config",
+        "plugin"
+    ],
+    "localizations": [
+        "en-us"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "ClickThroughBlocker"
+        },
+        {
+            "name": "ToolbarController"
+        },
+        {
+            "name": "SpaceTuxLibrary"
+        }
+    ],
+    "install": [
+        {
+            "find": "PartSculptor",
+            "install_to": "GameData",
+            "filter_regexp": "\\.pdb$"
+        }
+    ],
+    "download": "https://github.com/linuxgurugamer/PartSculptor/releases/download/0.0.7.63/PartSculptor-1.12.5-0.0.7.63.zip",
+    "download_size": 1695954,
+    "download_hash": {
+        "sha256": "C11146902065241B9CFBA87BEB2F1B0F42B6BB3DB802C47029EB46186F30CAED"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 2608902,
+    "release_date": "2026-12-21T20:04:55Z",
+    "x_generated_by": "netkan"
+}
