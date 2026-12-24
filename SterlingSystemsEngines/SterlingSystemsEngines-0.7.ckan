@@ -1,0 +1,56 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "SterlingSystemsEngines",
+    "name": "Sterling Engines",
+    "abstract": "Shared configs for the engine suites such as System Heat and Waterfall",
+    "author": "JadeOfMaar",
+    "version": "0.7",
+    "ksp_version": "1.12.5",
+    "license": "restricted",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/219609-*/",
+        "repository": "https://github.com/JadeOfMaar/SterlingSystems",
+        "bugtracker": "https://github.com/JadeOfMaar/SterlingSystems/issues",
+        "manual": "https://github.com/JadeOfMaar/SterlingSystems/wiki",
+        "discussions": "https://github.com/JadeOfMaar/SterlingSystems/discussions",
+        "remote-avc": "https://raw.githubusercontent.com/JadeOfMaar/SterlingSystems/main/GameData/SterlingSystems/Version/SterlingSystems.version"
+    },
+    "tags": [
+        "config"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "name": "SterlingSystemsAgency"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "SystemHeat"
+        },
+        {
+            "name": "Waterfall"
+        }
+    ],
+    "install": [
+        {
+            "find": "Engines",
+            "install_to": "GameData/SterlingSystems"
+        }
+    ],
+    "download": "https://github.com/JadeOfMaar/SterlingSystems/releases/download/0.7/SterlingSystems_Engines_0.7.zip",
+    "download_size": 44447196,
+    "download_hash": {
+        "sha1": "7E5568B5AD28FE5B40874025FAF161C9B2A553EB",
+        "sha256": "F286E3691319510D62E08AFD913B8980792A2F950A6E84DA18A56E8B54A9FE4E"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 244240,
+    "release_date": "2026-12-24T01:46:17Z",
+    "x_generated_by": "netkan"
+}
