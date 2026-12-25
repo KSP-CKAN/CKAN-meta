@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.2",
+    "identifier": "FPSThrottle",
+    "name": "FPS Throttle",
+    "abstract": "Watches the frame time in flight and switches off or slows down things you are not looking at to hold a target frame rate",
+    "author": "Rjoande",
+    "version": "0.3.0",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.99",
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232377-*",
+        "repository": "https://github.com/Rjoande/FPS-Throttle",
+        "bugtracker": "https://github.com/Rjoande/FPS-Throttle/issues",
+        "remote-avc": "https://raw.githubusercontent.com/Rjoande/FPS-Throttle/main/GameData/FPSThrottle/FPSThrottle.version"
+    },
+    "tags": [
+        "plugin",
+        "convenience"
+    ],
+    "depends": [
+        {
+            "name": "Harmony2"
+        }
+    ],
+    "supports": [
+        {
+            "name": "AvionicsSystems"
+        },
+        {
+            "name": "Firefly"
+        }
+    ],
+    "download": "https://github.com/Rjoande/FPS-Throttle/releases/download/v0.3.0/FPSThrottle_v0.3.0.zip",
+    "download_size": 34727,
+    "download_hash": {
+        "sha1": "E9428BDEC01A63E51EACEE3CA0E2FAC8C07E472C",
+        "sha256": "A12B51B7742C5AAA6A58D21F20F5D9A982858F375EB7F931851617703712527C"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 60183,
+    "release_date": "2026-12-20T11:35:20Z",
+    "x_generated_by": "netkan"
+}
