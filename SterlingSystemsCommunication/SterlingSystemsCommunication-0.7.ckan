@@ -1,0 +1,50 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "SterlingSystemsCommunication",
+    "name": "Sterling Communication",
+    "abstract": "Devices for CommNet connection and for beamed power.",
+    "author": "JadeOfMaar",
+    "version": "0.7",
+    "ksp_version": "1.12.5",
+    "license": "restricted",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/219609-*/",
+        "repository": "https://github.com/JadeOfMaar/SterlingSystems",
+        "bugtracker": "https://github.com/JadeOfMaar/SterlingSystems/issues",
+        "manual": "https://github.com/JadeOfMaar/SterlingSystems/wiki",
+        "discussions": "https://github.com/JadeOfMaar/SterlingSystems/discussions",
+        "remote-avc": "https://raw.githubusercontent.com/JadeOfMaar/SterlingSystems/main/GameData/SterlingSystems/Version/SterlingSystems.version"
+    },
+    "tags": [
+        "comms",
+        "parts"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "name": "SterlingSystemsAgency",
+            "min_version": "0.7"
+        }
+    ],
+    "install": [
+        {
+            "find": "Communication",
+            "install_to": "GameData/SterlingSystems"
+        }
+    ],
+    "download": "https://github.com/JadeOfMaar/SterlingSystems/releases/download/0.7/SterlingSystems_Communication_0.7.zip",
+    "download_size": 2848413,
+    "download_hash": {
+        "sha1": "BF293A6EBF0C27153F5695C90CAD2AE425E87E2F",
+        "sha256": "DC7E5FF54D75678780E676AEFA7CE2DA700AE909ED88341A9732B3F16B20E0DC"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 28150704,
+    "release_date": "2026-12-24T01:46:05Z",
+    "x_generated_by": "netkan"
+}
