@@ -1,0 +1,57 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "KerbalScienceOverhaul-CrowdSourcedScience",
+    "name": "Kerbal Science Overhaul - Localized CrowdSourced Science",
+    "abstract": "Localized and revised version of CrowdSourced Science, with extra results for JNSQ biomes. Replaces the original CrowdSourced Science.",
+    "author": "Rjoande",
+    "version": "1.3.3",
+    "ksp_version_min": "1.12",
+    "ksp_version_max": "1.12",
+    "license": "CC-BY-NC-SA-4.0",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/",
+        "repository": "https://github.com/Rjoande/KerbalScienceOverhaul",
+        "bugtracker": "https://github.com/Rjoande/KerbalScienceOverhaul/issues",
+        "metanetkan": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/ckan/KerbalScienceOverhaul-CrowdSourcedScience.netkan"
+    },
+    "tags": [
+        "config",
+        "science"
+    ],
+    "localizations": [
+        "en-us",
+        "it-it",
+        "zh-cn"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "KerbalScienceOverhaul"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "CrowdSourcedScience"
+        }
+    ],
+    "install": [
+        {
+            "find": "KSO_CrowdSourcedScience",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/Rjoande/KerbalScienceOverhaul/releases/download/v1.3.3/KerbalScienceOverhaul_v1.3.3.zip",
+    "download_size": 4649711,
+    "download_hash": {
+        "sha1": "0CEE9733CC1CAAFA9FEF01FED8E8821A3EC39325",
+        "sha256": "76D0C9696F534767AC70F9803D33F39258C0F84D06D7D3F21FBCA7152351914D"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 3127778,
+    "release_date": "2026-12-26T17:52:59Z",
+    "x_generated_by": "netkan"
+}
