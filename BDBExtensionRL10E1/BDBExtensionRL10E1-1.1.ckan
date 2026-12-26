@@ -1,0 +1,55 @@
+{
+    "spec_version": "v1.34",
+    "identifier": "BDBExtensionRL10E1",
+    "name": "BDB Extension: RL-10E-1",
+    "abstract": "An extension to Bluedog Design Bureau that adds a model for the RL-10E-1",
+    "author": "BobKermanIndustries",
+    "version": "1.1",
+    "ksp_version": "1.12.5",
+    "license": "CC-BY-NC-SA",
+    "resources": {
+        "spacedock": "https://spacedock.info/mod/4484/BDB%20Extension:%20RL-10E-1",
+        "repository": "https://github.com/BobKermanIndustries/BDB-Extension-RL-10E-1",
+        "bugtracker": "https://github.com/BobKermanIndustries/BDB-Extension-RL-10E-1/issues",
+        "x_screenshot": "https://spacedock.info/content/BobKermanIndustries_84174/BDB_Extension_RL-10E-1/BDB_Extension_RL-10E-1-1786667609.png"
+    },
+    "tags": [
+        "graphics",
+        "parts"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "BluedogDB"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "name": "Waterfall"
+        }
+    ],
+    "install": [
+        {
+            "find": "BDBRL10-E-1",
+            "install_to": "GameData",
+            "filter": ".git"
+        }
+    ],
+    "download": [
+        "https://github.com/BobKermanIndustries/BDB-Extension-RL-10E-1/releases/download/v1.1/BDBRL10E1V1_1.zip",
+        "https://spacedock.info/mod/4484/BDB%20Extension:%20RL-10E-1/download/v1.1"
+    ],
+    "download_size": 2947089,
+    "download_hash": {
+        "sha1": "E2AE11507EBDBE1C7684C864FC6A0A503D6342D8",
+        "sha256": "8ECDE79B3F221ABC89C02354F8C0EAFAC82B67085B3105A95C74BEFFF5A0925F"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 17087251,
+    "release_date": "2026-12-26T16:20:07.31306Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
