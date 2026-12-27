@@ -1,0 +1,54 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "ContractConfigurator-StationDecommission",
+    "name": "Contract Pack: Station Decommission",
+    "abstract": "Add-on for Contract Pack Bases and Stations. Evacuate and deorbit space stations that have been in orbit for more than a Kerbin year.",
+    "author": "Rjoande",
+    "version": "1.0.0",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.99",
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232360-*",
+        "repository": "https://github.com/Rjoande/ContractPack-StationDecommission",
+        "bugtracker": "https://github.com/Rjoande/ContractPack-StationDecommission/issues",
+        "remote-avc": "https://raw.githubusercontent.com/Rjoande/ContractPack-StationDecommission/main/GameData/ContractPacks/StationDecommission/StationDecommission.version"
+    },
+    "tags": [
+        "config",
+        "career",
+        "crewed"
+    ],
+    "localizations": [
+        "en-us",
+        "it-it"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "ContractConfigurator",
+            "min_version": "1.30"
+        },
+        {
+            "name": "ContractConfigurator-KerbinSpaceStation"
+        }
+    ],
+    "install": [
+        {
+            "find": "StationDecommission",
+            "install_to": "GameData/ContractPacks"
+        }
+    ],
+    "download": "https://github.com/Rjoande/ContractPack-StationDecommission/releases/download/v1.0.0/ContractConfigurator-StationDecommission_v1.0.0.zip",
+    "download_size": 8244,
+    "download_hash": {
+        "sha1": "2C8A92E4684598E698E614362DF331910AF89A8E",
+        "sha256": "DAC82D11379D3ACD34E1DBA78ED25C5CD665EE69C8AB52CF2AAFCCEFEE3B1B03"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 7744,
+    "release_date": "2026-12-02T23:04:48Z",
+    "x_generated_by": "netkan"
+}
