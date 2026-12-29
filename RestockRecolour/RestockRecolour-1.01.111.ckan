@@ -1,0 +1,73 @@
+{
+    "spec_version": "v1.34",
+    "identifier": "RestockRecolour",
+    "name": "Restock Recolour",
+    "abstract": "Recolour for Restock and Restock+",
+    "author": [
+        "MrShelter",
+        "PicoSpaceIndustries",
+        "Spartwo",
+        "UncleMateo"
+    ],
+    "version": "1.01.111",
+    "ksp_version": "1.12.5",
+    "license": "CC-BY-NC-SA-4.0",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/226088-112xwip-restock-recolour-4412/",
+        "spacedock": "https://spacedock.info/mod/3748/Restock%20Recolour",
+        "repository": "https://github.com/likeproblem/RestockRecolour",
+        "bugtracker": "https://github.com/likeproblem/RestockRecolour/issues",
+        "manual": "https://github.com/likeproblem/RestockRecolour/wiki",
+        "discussions": "https://github.com/likeproblem/RestockRecolour/discussions",
+        "x_screenshot": "https://spacedock.info/content/MrShelter_142311/Restock_Recolour/Restock_Recolour-1792200077.png"
+    },
+    "tags": [
+        "config",
+        "graphics"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "TexturesUnlimited"
+        },
+        {
+            "name": "ReStock"
+        },
+        {
+            "name": "ReStockPlus"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "TURD-StockRecolour"
+        },
+        {
+            "name": "TURD-BreakingGround"
+        },
+        {
+            "name": "TURD-MakingHistory"
+        }
+    ],
+    "install": [
+        {
+            "find": "TURD/TU_Restock",
+            "install_to": "GameData/TURD"
+        }
+    ],
+    "download": [
+        "https://github.com/likeproblem/RestockRecolour/releases/download/1.01.111/RestockRecolour_v1.01.111.zip",
+        "https://spacedock.info/mod/3748/Restock%20Recolour/download/1.01.111"
+    ],
+    "download_size": 19215864,
+    "download_hash": {
+        "sha1": "39395EE1AC7C18E6114B3125E69C52E2D9C4BAE2",
+        "sha256": "3EAA78D2CA8C075D87A597949C979A61A04980502A0148993D8BF3599E3E59E3"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 245680698,
+    "release_date": "2026-12-29T20:26:19.149091Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
