@@ -1,0 +1,62 @@
+{
+    "spec_version": "v1.4",
+    "comment": "Ships installed again",
+    "identifier": "RN-SovietSpacecraft",
+    "name": "Soviet Spacecraft - Soyuz, Progress, Vostok/Voskhod, TKS/VA",
+    "abstract": "Soviet spacecraft pack that contains Soyuz 7K-T, 7K-OKA, 7K-OKP 7K-T-AF and Progress 7K-TG, and Vostok/Voskhod spacecraft, and TKS/VA",
+    "author": "Raidernick",
+    "version": "1:v1.8.10",
+    "ksp_version_min": "1.3.0",
+    "ksp_version_max": "1.12.99",
+    "license": "CC-BY-NC-ND-3.0",
+    "resources": {
+        "homepage": "http://forum.kerbalspaceprogram.com/index.php?/topic/133579-*",
+        "repository": "https://github.com/KSP-RO/SovietSpacecraft",
+        "bugtracker": "https://github.com/KSP-RO/SovietSpacecraft/issues",
+        "remote-avc": "http://raw.githubusercontent.com/KSP-RO/SovietSpacecraft/master/GameData/RN_Soyuz/SovietSpacecraft.version"
+    },
+    "tags": [
+        "parts",
+        "crewed"
+    ],
+    "depends": [
+        {
+            "name": "BDAnimationModules"
+        },
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "TexturesUnlimited"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "RN-SalyutStations"
+        },
+        {
+            "name": "RN-SovietRockets"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "RN-SalyutStations-SoyuzFerries"
+        }
+    ],
+    "install": [
+        {
+            "find": "RN_Soyuz",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/KSP-RO/SovietSpacecraft/releases/download/v1.8.10/RN_SovietSpacecraft_v1.8.10.zip",
+    "download_size": 103171486,
+    "download_hash": {
+        "sha1": "AF488A12F55F3789A6BD1AAFB4643AB3DE750E84",
+        "sha256": "4080A2561DE930FFB2BEF57C982196225367A954791ABAD7379C4A46C6BD14B7"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 233558836,
+    "release_date": "2026-12-29T17:28:53Z",
+    "x_generated_by": "netkan"
+}
