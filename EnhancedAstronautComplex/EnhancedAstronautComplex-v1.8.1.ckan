@@ -1,0 +1,73 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "EnhancedAstronautComplex",
+    "name": "Enhanced Astronaut Complex",
+    "abstract": "Career and crew management enhancements for the Kerbal Space Program Astronaut Complex.",
+    "author": "ItchyBrother",
+    "version": "v1.8.1",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.5",
+    "license": "CC-BY-NC-ND-4.0",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/229909-enhanced-astronaut-complex-eac",
+        "repository": "https://github.com/ItchyBrother/EAC",
+        "bugtracker": "https://github.com/ItchyBrother/EAC/issues",
+        "remote-avc": "https://raw.githubusercontent.com/ItchyBrother/EAC/main/EAC.version"
+    },
+    "tags": [
+        "plugin",
+        "crewed",
+        "career"
+    ],
+    "provides": [
+        "EnhancedAstronautComplexContractConfig"
+    ],
+    "depends": [
+        {
+            "name": "Harmony2"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "ContractConfigurator"
+        }
+    ],
+    "supports": [
+        {
+            "name": "CrewQueueTwo"
+        },
+        {
+            "name": "EarnYourStripes"
+        },
+        {
+            "name": "FlightTracker"
+        },
+        {
+            "name": "DeepFreeze"
+        },
+        {
+            "name": "Kronometer"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "EnhancedAstronautComplexContractConfig"
+        }
+    ],
+    "install": [
+        {
+            "find": "EAC",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/ItchyBrother/EAC/releases/download/v1.8.1/EACv1.8.1.zip",
+    "download_size": 4006822,
+    "download_hash": {
+        "sha1": "FA5283E2C8B2C1D7A25B4B8DADFC4D87992E3F3F",
+        "sha256": "9FF53AFEFC5B64B9BDC6E8355CFAE5936E89C5F4A6E6BB143EE0AF7DBD299317"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 5430700,
+    "release_date": "2026-12-30T15:36:28Z",
+    "x_generated_by": "netkan"
+}
