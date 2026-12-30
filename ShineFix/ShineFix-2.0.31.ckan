@@ -1,0 +1,56 @@
+{
+    "spec_version": "v1.34",
+    "identifier": "ShineFix",
+    "name": "ShineFix",
+    "abstract": "a simple mod returning gloss and shininess to the stock parts",
+    "author": "rockmeowstar",
+    "version": "2.0.31",
+    "ksp_version": "1.12.5",
+    "license": "GPL-3.0",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/225969-1125-shinefix-adds-proper-reflections-to-kerbal-space-program-1/",
+        "spacedock": "https://spacedock.info/mod/3764/ShineFix",
+        "repository": "https://github.com/rockmeowstar/KSP_ShineFix",
+        "bugtracker": "https://github.com/rockmeowstar/KSP_ShineFix/issues",
+        "license": "https://github.com/rockmeowstar/KSP_ShineFix/blob/main/LICENSE",
+        "x_screenshot": "https://spacedock.info/content/rockmeowstar_143017/ShineFix/ShineFix-1731717511.jpg"
+    },
+    "tags": [
+        "config",
+        "plugin",
+        "graphics"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Harmony2"
+        },
+        {
+            "name": "Deferred"
+        },
+        {
+            "name": "Shabby"
+        }
+    ],
+    "install": [
+        {
+            "find": "000_ShineFixDynamic",
+            "install_to": "GameData"
+        }
+    ],
+    "download": [
+        "https://github.com/rockmeowstar/KSP_ShineFix/releases/download/2.0.31/ShineFix-2.0.31.zip",
+        "https://spacedock.info/mod/3764/ShineFix/download/2.0.31"
+    ],
+    "download_size": 181246804,
+    "download_hash": {
+        "sha1": "AB208B5B9699FC45A5188C425C58FBA10640632D",
+        "sha256": "DF53D14F46BDC35A45059D30A0BB0CEF162510E66D78CF59CC19BE9F852A5943"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 188411321,
+    "release_date": "2026-12-30T13:36:16.010318Z",
+    "x_generated_by": "netkan"
+}
