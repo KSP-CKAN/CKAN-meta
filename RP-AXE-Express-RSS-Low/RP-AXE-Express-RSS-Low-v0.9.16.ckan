@@ -1,0 +1,137 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "RP-AXE-Express-RSS-Low",
+    "name": "RP-AXE Express (RSS, Low graphics)",
+    "abstract": "One-click RP-AXE: the mod, its stack and tools, and the RSS Low (textures only: 4K offered, size your choice) graphics set.",
+    "description": "A one-click RP-AXE install: the mod, the Realism Overhaul stack and every part mod the tree places, the recommended tools, and a graphics set, all as hard dependencies. Everything RP-AXE needs is in here. TEXTURE SIZE: one recommendation is the RSS planet texture pack, ticked at this preset's size (RSSTextures4096 on Low, RSSTextures16K on High). Keep it, or untick it and CKAN asks which pack you want: 2K (0.1 GB), 4K (0.4 GB), 8K (1.0 GB) or 16K (1.9 GB); one size covers every planet. The other recommendations CKAN offers come from the dependencies themselves (Bluedog Design Bureau via ModularLaunchPads, Parallax via RSS, IVA mods via the capsules) and the tree places nothing from them: untick them and press Continue. Do not press Cancel, which aborts the whole install. Then start a new Career.",
+    "author": [
+        "miskoltrans"
+    ],
+    "version": "v0.9.16",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.5",
+    "license": "CC-BY-NC-SA-4.0",
+    "resources": {
+        "homepage": "https://github.com/miskoltrans/RP-AXE",
+        "repository": "https://github.com/miskoltrans/RP-AXE",
+        "bugtracker": "https://github.com/miskoltrans/RP-AXE/issues",
+        "metanetkan": "https://raw.githubusercontent.com/miskoltrans/RP-AXE/main/RP-AXE-Express-RSS-Low.netkan"
+    },
+    "tags": [
+        "config",
+        "career",
+        "graphics"
+    ],
+    "depends": [
+        {
+            "name": "RP-AXE"
+        },
+        {
+            "name": "MechJeb2"
+        },
+        {
+            "name": "TestFlight"
+        },
+        {
+            "name": "KerbalAlarmClock"
+        },
+        {
+            "name": "StockAlarmClockDisabler"
+        },
+        {
+            "name": "TransferWindowPlannerFork"
+        },
+        {
+            "name": "TargetInterceptPlanner"
+        },
+        {
+            "name": "BetterTimeWarpCont"
+        },
+        {
+            "name": "BackgroundThrust"
+        },
+        {
+            "name": "RSSDateTimeFormatter"
+        },
+        {
+            "name": "KerbalRenamer"
+        },
+        {
+            "name": "TextureReplacer"
+        },
+        {
+            "name": "AtmosphereAutopilot"
+        },
+        {
+            "name": "RCSBuildAid"
+        },
+        {
+            "name": "EditorExtensionsRedux"
+        },
+        {
+            "name": "HangerExtenderExtended"
+        },
+        {
+            "name": "Waterfall"
+        },
+        {
+            "name": "TexturesUnlimited"
+        },
+        {
+            "name": "Shabby"
+        },
+        {
+            "name": "Resurfaced"
+        },
+        {
+            "name": "Firefly"
+        },
+        {
+            "name": "ZTheme"
+        },
+        {
+            "name": "ROLoadingImages"
+        },
+        {
+            "name": "KSPTextureLoader"
+        },
+        {
+            "name": "DistantObject"
+        },
+        {
+            "name": "PlanetShine"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "RSSTextures4096"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "RP-AXE-Express-RSS-High"
+        },
+        {
+            "name": "RP-AXE-Express-Sol"
+        },
+        {
+            "name": "Sol-Core"
+        }
+    ],
+    "install": [
+        {
+            "find": "RP-AXE-Express-RSS-Low",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/miskoltrans/RP-AXE/releases/download/v0.9.16/RP-AXE-Express-RSS-Low.zip",
+    "download_size": 729,
+    "download_hash": {
+        "sha1": "E8DBDCB97DD71C98C56A1F6477F4E7EDA9A497CE",
+        "sha256": "F2C6148DD409294B1CA61C1E50AF19A72AB2FA7C28598B060D0F2FE8A2EEF87E"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 721,
+    "release_date": "2026-12-31T00:25:27Z",
+    "x_generated_by": "netkan"
+}
