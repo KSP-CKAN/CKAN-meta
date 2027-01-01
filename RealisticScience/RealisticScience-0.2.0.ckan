@@ -1,0 +1,57 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "RealisticScience",
+    "name": "RealisticScience",
+    "abstract": "Run timed experiments, store samples and transmit science data across missions.",
+    "author": "SlamperBOOM",
+    "version": "0.2.0",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://github.com/SlamperBOOM/RealisticScience",
+        "repository": "https://github.com/SlamperBOOM/RealisticScience",
+        "bugtracker": "https://github.com/SlamperBOOM/RealisticScience/issues"
+    },
+    "tags": [
+        "plugin",
+        "science"
+    ],
+    "localizations": [
+        "en-us",
+        "ru"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Harmony2"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "BackgroundResourceProcessing"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "Kerbalism"
+        }
+    ],
+    "install": [
+        {
+            "find": "RealisticScience",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/SlamperBOOM/RealisticScience/releases/download/v0.2.0/RealisticScience-0.2.0.zip",
+    "download_size": 81909,
+    "download_hash": {
+        "sha1": "39F7AECDD2B25ADE0A43B537E263D96E1DE2BD47",
+        "sha256": "420E3E8D9C8EC15865125BFB6FA640B1D790F78E4883B0C63798D1DB9BE3F3AA"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 205755,
+    "release_date": "2026-12-31T12:44:54Z",
+    "x_generated_by": "netkan"
+}
