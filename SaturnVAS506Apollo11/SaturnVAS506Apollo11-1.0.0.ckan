@@ -1,0 +1,59 @@
+{
+    "spec_version": "v1.10",
+    "identifier": "SaturnVAS506Apollo11",
+    "name": "Saturn V AS-506 - Apollo 11",
+    "abstract": "v1.0.0 for KSP 1.12.5 — 39 functional parts, 7 craft, Columbia and Eagle IVAs, ML-1 mobile launcher and optional realistic plumes. Full includes all enhancements.",
+    "author": "NatSel_IV",
+    "version": "1.0.0",
+    "ksp_version": "1.12.5",
+    "license": "restricted",
+    "resources": {
+        "spacedock": "https://spacedock.info/mod/5064/Saturn%20V%20AS-506%20-%20Apollo%2011",
+        "repository": "https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod",
+        "bugtracker": "https://github.com/NatSel-IV/Saturn-V-AS506-KSP-Mod/issues",
+        "x_screenshot": "https://spacedock.info/content/NatSel_IV_198863/Saturn_V_AS-506_-_Apollo_11_Phase_07_Beta/Saturn_V_AS-506_-_Apollo_11_Phase_07_Beta-1798510666.png"
+    },
+    "tags": [
+        "crewed",
+        "first-person",
+        "parts",
+        "plugin"
+    ],
+    "recommends": [
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "FerramAerospaceResearchContinued"
+        },
+        {
+            "name": "RealHeat"
+        },
+        {
+            "name": "RealSolarSystem"
+        }
+    ],
+    "install": [
+        {
+            "find_regexp": "^GameData/[^/]*AS506",
+            "install_to": "GameData"
+        },
+        {
+            "file": "Ships",
+            "install_to": "Ships"
+        }
+    ],
+    "download": "https://spacedock.info/mod/5064/Saturn%20V%20AS-506%20-%20Apollo%2011/download/1.0.0",
+    "download_size": 169098567,
+    "download_hash": {
+        "sha1": "48DE71AE9F96F914770984565E2AAC11B99D9F82",
+        "sha256": "4824A4812301CD6CE025056EA2D30DACCCEB0E1108F2B1D85530CEA895CA6A68"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 374410363,
+    "release_date": "2026-12-30T03:13:59.615163Z",
+    "x_via": "Automated SpaceDock CKAN submission",
+    "x_generated_by": "netkan"
+}
