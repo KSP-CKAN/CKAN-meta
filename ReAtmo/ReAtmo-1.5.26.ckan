@@ -1,0 +1,61 @@
+{
+    "spec_version": 1,
+    "identifier": "ReAtmo",
+    "name": "ReAtmo",
+    "abstract": "Atmosphere, oceans, volumetric clouds, weather and flight optics for stock KSP and RSS.",
+    "description": "Includes 16K vector cloud charts for Kerbin, Laythe and RSS Earth, with drifting high clouds, seasonal snow, local inland ice and storm-dependent lightning. Aircraft can leave wing vortices and jet contrails and cast shadows on nearby clouds. Use F7 in flight to adjust reentry effects and the spark temperature threshold. Firefly and Emberwake take priority over ReAtmo entry effects. Requires KSP Community Fixes. Incompatible with Scatterer and Environmental Visual Enhancements (EVE and EVE Redux), including Blackrack's Volumetric Clouds when using those runtimes. Do not run a second cloud renderer such as Low End Volumetric Clouds or JebRaymarch alongside ReAtmo clouds. TUFX is partially compatible. From 1.4.1 FAR takes priority for aerodynamics. See the compatibility table before combining weather and visual mods.",
+    "author": "MangoTechKSP",
+    "version": "1.5.26",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.5",
+    "license": "AGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/MangoTechKSP/ReAtmo#compatibility",
+        "repository": "https://github.com/MangoTechKSP/ReAtmo",
+        "bugtracker": "https://github.com/MangoTechKSP/ReAtmo/issues",
+        "discussions": "https://github.com/MangoTechKSP/ReAtmo/discussions"
+    },
+    "tags": [
+        "config",
+        "graphics",
+        "plugin"
+    ],
+    "localizations": [
+        "en-us",
+        "zh-cn"
+    ],
+    "depends": [
+        {
+            "name": "KSPCommunityFixes"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "ParallaxContinued"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "Scatterer"
+        },
+        {
+            "name": "EnvironmentalVisualEnhancements"
+        }
+    ],
+    "install": [
+        {
+            "file": "GameData/ReAtmo",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/MangoTechKSP/ReAtmo/releases/download/1.5.26/ReAtmo-1.5.26.zip",
+    "download_size": 19692813,
+    "download_hash": {
+        "sha1": "69601387E14E22B6CAF482B671CDC7FEBD636F57",
+        "sha256": "AF59B9385C9CA5144CED2F8D0E25B9F864B292ED30C56AF0A38D6D004CAB2DFD"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 20903180,
+    "release_date": "2027-01-02T16:30:19Z",
+    "x_generated_by": "netkan"
+}
